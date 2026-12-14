@@ -6,10 +6,10 @@
 
 Das Spiel ist in Entwicklung. Dieses Repository enthält nur die **aktuelle Testversion** zum Herunterladen, keinen Quellcode.
 
-**Aktuelle Version: 0.4.2** · [Was ist neu?](https://github.com/JackONeill199/acrevion-playtest/releases/latest)
+**Aktuelle Version: 0.4.3** · [Was ist neu?](https://github.com/JackONeill199/acrevion-playtest/releases/latest)
 
 ## Herunterladen und starten
-1. Auf der Seite [**Neueste Version**](https://github.com/JackONeill199/acrevion-playtest/releases/latest) unter *Assets* die Datei **`ACREVION-0.4.2-windows.zip`** herunterladen (etwa 1,2 GB).
+1. Auf der Seite [**Neueste Version**](https://github.com/JackONeill199/acrevion-playtest/releases/latest) unter *Assets* die Datei **`ACREVION-0.4.3-windows.zip`** herunterladen (etwa 1,2 GB).
 2. Die Zip an einen beliebigen Ort entpacken.
 3. **`Acrevion.exe`** starten. Eine Installation ist nicht nötig, Godot oder .NET braucht es nicht.
 4. Windows SmartScreen kann warnen, weil die EXE nicht signiert ist. Dann *Weitere Informationen → Trotzdem ausführen* wählen.
@@ -21,7 +21,7 @@ Das Spiel ist in Entwicklung. Dieses Repository enthält nur die **aktuelle Test
 - etwa 3,2 GB freier Speicherplatz für das entpackte Spiel (dazu die Zip)
 
 ### macOS (Versuchsversion)
-1. Unter *Assets* die Datei **`ACREVION-0.4.2-macos.zip`** herunterladen (etwa 1,3 GB). Safari entpackt sie meist selbst, sonst die Zip doppelklicken.
+1. Unter *Assets* die Datei **`ACREVION-0.4.3-macos.zip`** herunterladen (etwa 1,3 GB). Safari entpackt sie meist selbst, sonst die Zip doppelklicken.
 2. **`ACREVION.app`** in den Ordner *Programme* ziehen.
 3. Die App ist nicht von Apple beglaubigt. Beim ersten Start deshalb **Rechtsklick → Öffnen → Öffnen** wählen. Ab macOS 15 erst normal öffnen, dann unter *Systemeinstellungen → Datenschutz & Sicherheit* auf **Dennoch öffnen** klicken.
 4. Nur als Rückfall, falls sie trotzdem nicht startet („Launchd job spawn failed“ oder sie schließt sich sofort), im Terminal:
