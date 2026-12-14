@@ -6,10 +6,10 @@
 
 Das Spiel ist in Entwicklung. Dieses Repository enthält nur die **aktuelle Testversion** zum Herunterladen, keinen Quellcode.
 
-**Aktuelle Version: 0.4.0** · [Was ist neu?](https://github.com/JackONeill199/acrevion-playtest/releases/latest)
+**Aktuelle Version: 0.4.1** · [Was ist neu?](https://github.com/JackONeill199/acrevion-playtest/releases/latest)
 
 ## Herunterladen und starten
-1. Auf der Seite [**Neueste Version**](https://github.com/JackONeill199/acrevion-playtest/releases/latest) unter *Assets* die Datei **`ACREVION-0.4.0-windows.zip`** herunterladen (etwa 1,2 GB).
+1. Auf der Seite [**Neueste Version**](https://github.com/JackONeill199/acrevion-playtest/releases/latest) unter *Assets* die Datei **`ACREVION-0.4.1-windows.zip`** herunterladen (etwa 1,2 GB).
 2. Die Zip an einen beliebigen Ort entpacken.
 3. **`Acrevion.exe`** starten. Eine Installation ist nicht nötig, Godot oder .NET braucht es nicht.
 4. Windows SmartScreen kann warnen, weil die EXE nicht signiert ist. Dann *Weitere Informationen → Trotzdem ausführen* wählen.
@@ -21,9 +21,14 @@ Das Spiel ist in Entwicklung. Dieses Repository enthält nur die **aktuelle Test
 - etwa 3,2 GB freier Speicherplatz für das entpackte Spiel (dazu die Zip)
 
 ### macOS (Versuchsversion)
-1. Unter *Assets* die Datei **`ACREVION-0.4.0-macos.zip`** herunterladen (etwa 1,3 GB). Safari entpackt sie meist selbst, sonst die Zip doppelklicken.
+1. Unter *Assets* die Datei **`ACREVION-0.4.1-macos.zip`** herunterladen (etwa 1,3 GB). Safari entpackt sie meist selbst, sonst die Zip doppelklicken.
 2. **`ACREVION.app`** in den Ordner *Programme* ziehen.
 3. Die App ist nicht von Apple beglaubigt. Beim ersten Start deshalb **Rechtsklick → Öffnen → Öffnen** wählen. Ab macOS 15 erst normal öffnen, dann unter *Systemeinstellungen → Datenschutz & Sicherheit* auf **Dennoch öffnen** klicken.
+4. Nur als Rückfall, falls sie trotzdem nicht startet („Launchd job spawn failed“ oder sie schließt sich sofort), im Terminal:
+   ```sh
+   xattr -cr /Applications/ACREVION.app
+   codesign --force --deep -s - /Applications/ACREVION.app
+   ```
 
 Voraussetzungen: macOS 12 oder neuer, Mac mit Apple-Chip (M1 oder neuer), 16 GB Arbeitsspeicher empfohlen. Intel-Macs starten die App auch, sind aber ungetestet und vermutlich zu langsam.
 Spielstände und Protokoll liegen unter `~/Library/Application Support/Godot/app_userdata/ACREVION`.
