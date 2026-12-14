@@ -6,10 +6,10 @@
 
 Das Spiel ist in Entwicklung. Dieses Repository enthält nur die **aktuelle Testversion** zum Herunterladen, keinen Quellcode.
 
-**Aktuelle Version: 0.3.1** · [Was ist neu?](https://github.com/JackONeill199/acrevion-playtest/releases/latest)
+**Aktuelle Version: 0.4.0** · [Was ist neu?](https://github.com/JackONeill199/acrevion-playtest/releases/latest)
 
 ## Herunterladen und starten
-1. Auf der Seite [**Neueste Version**](https://github.com/JackONeill199/acrevion-playtest/releases/latest) unter *Assets* die Datei **`ACREVION-0.3.1-windows.zip`** herunterladen (etwa 1,2 GB).
+1. Auf der Seite [**Neueste Version**](https://github.com/JackONeill199/acrevion-playtest/releases/latest) unter *Assets* die Datei **`ACREVION-0.4.0-windows.zip`** herunterladen (etwa 1,2 GB).
 2. Die Zip an einen beliebigen Ort entpacken.
 3. **`Acrevion.exe`** starten. Eine Installation ist nicht nötig, Godot oder .NET braucht es nicht.
 4. Windows SmartScreen kann warnen, weil die EXE nicht signiert ist. Dann *Weitere Informationen → Trotzdem ausführen* wählen.
@@ -20,6 +20,14 @@ Das Spiel ist in Entwicklung. Dieses Repository enthält nur die **aktuelle Test
 - 16 GB Arbeitsspeicher empfohlen
 - etwa 3,2 GB freier Speicherplatz für das entpackte Spiel (dazu die Zip)
 
+### macOS (Versuchsversion)
+1. Unter *Assets* die Datei **`ACREVION-0.4.0-macos.zip`** herunterladen (etwa 1,3 GB). Safari entpackt sie meist selbst, sonst die Zip doppelklicken.
+2. **`ACREVION.app`** in den Ordner *Programme* ziehen.
+3. Die App ist nicht von Apple beglaubigt. Beim ersten Start deshalb **Rechtsklick → Öffnen → Öffnen** wählen. Ab macOS 15 erst normal öffnen, dann unter *Systemeinstellungen → Datenschutz & Sicherheit* auf **Dennoch öffnen** klicken.
+
+Voraussetzungen: macOS 12 oder neuer, Mac mit Apple-Chip (M1 oder neuer), 16 GB Arbeitsspeicher empfohlen. Intel-Macs starten die App auch, sind aber ungetestet und vermutlich zu langsam.
+Spielstände und Protokoll liegen unter `~/Library/Application Support/Godot/app_userdata/ACREVION`.
+
 ## Steuerung (Auszug)
 Alle Tasten lassen sich unter *Einstellungen → Steuerung* ändern.
 
@@ -28,7 +36,7 @@ Alle Tasten lassen sich unter *Einstellungen → Steuerung* ändern.
 | Flug | **W/S** vor/zurück · **A/D** seitwärts · **Linke Maustaste halten** zur Maus drehen · **Shift** Nachbrenner · **V** Flugassistenz an/aus · **Mausrad** Zoom |
 | Andocken | **F** Andockerlaubnis anfordern / abdocken · **G** Dockingcomputer |
 | Kampf | läuft automatisch · **T** Ziel wechseln · **F1–F4** Kampfprofile · **U** Kampf- und Schiffskonfiguration |
-| Oberfläche | **M** Karte · **F12** Flotte · **I** Inventar · **L** Handel · **F6** Schiffsregister · **F5/F9** Schnellspeichern/-laden · **Esc** Menü |
+| Oberfläche | **M** Karte · **9** Kinomodus (automatische Kamera) · **F12** Flotte · **I** Inventar · **L** Handel · **F6** Schiffsregister · **F5/F9** Schnellspeichern/-laden · **Esc** Menü |
 
 **Erste Schritte:** Du startest mit einem kleinen Schiff vor der Halcyon-Börse. Docke mit **F** an, nimm im Stationsterminal einen Auftrag an oder kaufe günstig ein und verkaufe woanders teurer. In der Nähe liegen herrenlose Wracks.
 
